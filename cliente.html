@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal de Cliente - Estudio Lumière</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="contenedor barra-nav">
+      <a href="index.html" class="logo">Estudio <span>Lumière</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios_fotograficos.html">Servicios</a></li>
+          <li><a href="portafolio.html">Portafolio</a></li>
+          <li><a href="agendar_sesion.html">Agendar Sesión</a></li>
+          <li><a href="cliente.html" class="activo">Cliente</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor seccion">
+    <div class="titulo-seccion">
+      <h2>Portal de Cliente</h2>
+      <p>Busca citas por código, nombre o correo, confirma o elimina reservas.</p>
+    </div>
+
+    <div class="caja" style="margin-bottom: 24px;">
+      <div class="campo">
+        <label for="buscar-cliente">Buscar reserva</label>
+        <input type="text" id="buscar-cliente" placeholder="Ej. LUM-1042, Camila o correo">
+      </div>
+      <div>
+        <button type="button" id="btn-buscar" class="btn">Buscar</button>
+        <button type="button" id="btn-limpiar" class="btn btn-oscuro">Mostrar Todas</button>
+      </div>
+    </div>
+
+    <table class="tabla-reservas">
+      <thead>
+        <tr>
+          <th>Código</th>
+          <th>Cliente</th>
+          <th>Servicio</th>
+          <th>Fecha y Turno</th>
+          <th>Estado</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="cuerpo-tabla"></tbody>
+    </table>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <p><strong>Estudio Lumière</strong> — Jr. Carabaya 450, Cercado de Huancavelica (Ref. a media cuadra de la Plaza de Armas)</p>
+      <p>Atención: Lunes a Sábado de 09:00 a 20:00 · Teléfono: (067) 451-200</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

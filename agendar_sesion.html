@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendar Sesión - Estudio Lumière</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="contenedor barra-nav">
+      <a href="index.html" class="logo">Estudio <span>Lumière</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios_fotograficos.html">Servicios</a></li>
+          <li><a href="portafolio.html">Portafolio</a></li>
+          <li><a href="agendar_sesion.html" class="activo">Agendar Sesión</a></li>
+          <li><a href="cliente.html">Cliente</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor seccion">
+    <div class="titulo-seccion">
+      <h2>Agendar Cita y Solicitar Llamada</h2>
+      <p>Registra tu sesión en el estudio o solicita que te llamemos.</p>
+    </div>
+
+    <div class="layout-2col">
+      <form id="form-cita" class="caja">
+        <h3>Formulario de Reserva</h3>
+
+        <div class="campo">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" placeholder="Ej. Andrés Matamoros">
+        </div>
+
+        <div class="campo">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" placeholder="correo@ejemplo.com">
+        </div>
+
+        <div class="campo">
+          <label for="telefono">Celular</label>
+          <input type="tel" id="telefono" placeholder="957274357">
+        </div>
+
+        <div class="campo">
+          <label for="paquete">Paquete</label>
+          <select id="paquete">
+            <option value="retrato">Retrato en Estudio (S/ 150)</option>
+            <option value="comercial">Sesión Comercial y Marca (S/ 280)</option>
+            <option value="completa">Producción Completa (S/ 420)</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="fecha">Fecha</label>
+          <input type="date" id="fecha">
+        </div>
+
+        <div class="campo">
+          <label>Turno</label>
+          <label><input type="radio" name="turno" value="Mañana (09:00 - 12:00)" checked> Mañana (09:00 - 12:00)</label>
+          <label><input type="radio" name="turno" value="Tarde (14:00 - 17:00)"> Tarde (14:00 - 17:00)</label>
+          <label><input type="radio" name="turno" value="Noche (17:30 - 20:00)"> Noche (17:30 - 20:00)</label>
+        </div>
+
+        <button type="submit" class="btn">Confirmar Reserva</button>
+        <div id="alerta-cita" class="alerta-dom"></div>
+      </form>
+
+      <aside class="caja">
+        <h3>Solicitar Llamada</h3>
+        <form id="form-llamada" style="display:flex; flex-direction:column; gap:12px;">
+          <div class="campo">
+            <label for="tel-llamada">Número celular</label>
+            <input type="tel" id="tel-llamada" placeholder="957274357">
+          </div>
+          <div class="campo">
+            <label for="franja-llamada">Horario preferido</label>
+            <select id="franja-llamada">
+              <option value="Mañana (09:00 - 12:30)">Mañana (09:00 - 12:30)</option>
+              <option value="Tarde (14:00 - 18:30)">Tarde (14:00 - 18:30)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-oscuro">Solicitar Llamada</button>
+          <div id="alerta-llamada" class="alerta-dom"></div>
+        </form>
+
+        <div class="direccion-box">
+          <p><strong>Dirección:</strong> Jr. Carabaya 450, Cercado de Huancavelica</p>
+          <p><strong>Referencia:</strong> A media cuadra de la Plaza de Armas</p>
+          <p><strong>Teléfono:</strong> (067) 451-200</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <p><strong>Estudio Lumière</strong> — Jr. Carabaya 450, Cercado de Huancavelica (Ref. a media cuadra de la Plaza de Armas)</p>
+      <p>Atención: Lunes a Sábado de 09:00 a 20:00 · Teléfono: (067) 451-200</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio - Estudio Lumière</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="contenedor barra-nav">
+      <a href="index.html" class="logo">Estudio <span>Lumière</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios_fotograficos.html">Servicios</a></li>
+          <li><a href="portafolio.html" class="activo">Portafolio</a></li>
+          <li><a href="agendar_sesion.html">Agendar Sesión</a></li>
+          <li><a href="cliente.html">Cliente</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor seccion">
+    <div class="titulo-seccion">
+      <h2>Portafolio Fotográfico</h2>
+      <p>Filtra por categoría y pasa el cursor sobre cada imagen para ver los detalles.</p>
+    </div>
+
+    <div class="barra-filtros">
+      <button type="button" class="btn-filtro activo-filtro" data-filtro="todos">Todos</button>
+      <button type="button" class="btn-filtro" data-filtro="retrato">Retrato</button>
+      <button type="button" class="btn-filtro" data-filtro="producto">Producto</button>
+      <button type="button" class="btn-filtro" data-filtro="corporativo">Corporativo</button>
+    </div>
+    <p id="contador-galeria" style="margin-bottom: 16px; font-weight: bold;">Mostrando 6 fotografía(s)</p>
+
+    <div class="grid-3">
+      <article class="item-galeria" data-categoria="retrato">
+        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=700&q=80" alt="Retrato 1">
+        <div class="overlay-info">
+          <h3>Retrato en Estudio</h3>
+          <p>Luz suave lateral con octabox.</p>
+        </div>
+      </article>
+
+      <article class="item-galeria" data-categoria="producto">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80" alt="Producto 1">
+        <div class="overlay-info">
+          <h3>Audio y Tecnología</h3>
+          <p>Iluminación limpia para catálogo.</p>
+        </div>
+      </article>
+
+      <article class="item-galeria" data-categoria="corporativo">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80" alt="Corporativo 1">
+        <div class="overlay-info">
+          <h3>Perfil Ejecutivo</h3>
+          <p>Retrato profesional para marca personal.</p>
+        </div>
+      </article>
+
+      <article class="item-galeria" data-categoria="producto">
+        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=700&q=80" alt="Producto 2">
+        <div class="overlay-info">
+          <h3>Fotografía de Objeto</h3>
+          <p>Control de reflejos en set fotográfico.</p>
+        </div>
+      </article>
+
+      <article class="item-galeria" data-categoria="retrato">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="Retrato 2">
+        <div class="overlay-info">
+          <h3>Lookbook de Estudio</h3>
+          <p>Esquema cálido y encuadre editorial.</p>
+        </div>
+      </article>
+
+      <article class="item-galeria" data-categoria="corporativo">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=700&q=80" alt="Corporativo 2">
+        <div class="overlay-info">
+          <h3>Sesión Especial</h3>
+          <p>Composición balanceada en grupo.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <p><strong>Estudio Lumière</strong> — Jr. Carabaya 450, Cercado de Huancavelica (Ref. a media cuadra de la Plaza de Armas)</p>
+      <p>Atención: Lunes a Sábado de 09:00 a 20:00 · Teléfono: (067) 451-200</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
